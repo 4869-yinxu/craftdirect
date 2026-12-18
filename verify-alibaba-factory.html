@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Verify a Chinese Factory on Alibaba (2026 Checklist)</title>
+  <meta name="description" content="Learn how to verify a Chinese factory on Alibaba and spot trading companies before wiring a 30% deposit. 2026 forensic checklist using NECIPS, MEE permits, and 1688." />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does Alibaba Trade Assurance protect against quality defects?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only partially. Trade Assurance is effective for non-delivery, but subtle quality defects and bait-and-switch materials are hard to win in disputes unless your purchase order specifies exact measurable tolerances."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you tell if an Alibaba supplier is a real factory or a trading company?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Check three public Chinese records: (1) Business Scope on NECIPS (gsxt.gov.cn) for 生产/制造 (Production/Manufacturing) vs 批发/贸易 (Wholesale/Trading), (2) Insured employee headcount and Paid-in Capital, and (3) Active Pollution Discharge Permit on permit.mee.gov.cn."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When should I use a $95 Forensic Desk Audit vs QIMA or SGS ($299+)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use a Forensic Desk Audit before paying for samples or wiring a 30% deposit to eliminate trading companies and benchmark 1688 factory prices. Use QIMA or SGS on-site inspection before releasing the 70% balance for physical AQL carton checks and lab testing."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --ok: #15803d;
+      --ok-bg: #f0fdf4;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+    }
+    .nav-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+    .brand { font-weight: 700; color: var(--text); text-decoration: none; }
+    .nav-links a {
+      margin-left: 18px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 32px;
+      margin-top: 24px;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin: 0 0 16px;
+    }
+    .lead {
+      font-size: 1.08rem;
+      color: #1e293b;
+      background: #f1f5f9;
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin: 34px 0 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 28px;
+      font-size: 0.95rem;
+    }
+    caption {
+      text-align: left;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    thead th {
+      background: #f1f5f9;
+      font-weight: 700;
+    }
+    .badge-ok {
+      display: inline-block;
+      background: var(--ok-bg);
+      color: var(--ok);
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .badge-bad {
+      display: inline-block;
+      background: var(--danger-bg);
+      color: var(--danger);
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .cta-box {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 28px;
+      margin: 32px 0;
+    }
+    .cta-box h3 { margin: 0 0 10px; font-size: 1.3rem; }
+    .cta-box p { color: #cbd5e1; margin: 0 0 18px; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-primary {
+      display: inline-block;
+      background: #14b8a6;
+      color: #0f172a;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .btn-secondary {
+      display: inline-block;
+      border: 1px solid #64748b;
+      color: #f8fafc;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .faq-item { margin-bottom: 18px; }
+    .faq-item strong { display: block; margin-bottom: 4px; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.875rem;
+      margin-top: 32px;
+    }
+    @media (max-width: 640px) {
+      article { padding: 24px 18px; }
+      h1 { font-size: 1.55rem; }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="#">China Factory Forensic Audit</a>
+      <nav class="nav-links">
+        <a href="#comparison">Factory vs. Middleman</a>
+        <a href="#vs-alternatives">Audit Options ($29–$299+)</a>
+        <a href="#checklist">3-Step Verification</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article>
+      <h1>How to Verify a Chinese Factory on Alibaba (2026 Checklist)</h1>
+
+      <p class="lead">
+        <strong>Direct answer:</strong> Alibaba "Verified" and "Gold Supplier" badges only prove a company paid platform membership fees—they do not prove the seller owns a factory. To verify a real Chinese manufacturer in 15 minutes, cross-check three public records before wiring any deposit: (1) their 18-digit Unified Social Credit Code on China's official registry (<code>gsxt.gov.cn</code>) for manufacturing scope, (2) their Ministry of Ecology Pollution Discharge Permit (<code>permit.mee.gov.cn</code>), and (3) whether their corporate bank account name matches the Chinese license.
+      </p>
+
+      <h2 id="comparison">Alibaba Trading Company vs. Direct Manufacturer: How to Tell</h2>
+      <p>
+        Across e-commerce communities like r/ecommerce and r/FulfillmentByAmazon, the #1 reason buyers suffer 150%–350% markups and "golden sample" bait-and-switch disasters is dealing with an undisclosed trading company posing as a factory. Use this forensic table to classify any supplier:
+      </p>
+
+      <table>
+        <caption>Forensic Comparison: Real Direct Factory vs. Undisclosed Trading Company</caption>
+        <thead>
+          <tr>
+            <th scope="col">Verification Signal</th>
+            <th scope="col">Real Direct Factory</th>
+            <th scope="col">Trading Company (Middleman)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Business Scope (经营范围)</th>
+            <td><span class="badge-ok">生产 / 制造</span> (Production / Manufacturing)</td>
+            <td><span class="badge-bad">批发 / 贸易 / 零售</span> (Wholesale / Trading)</td>
+          </tr>
+          <tr>
+            <th scope="row">Pollution Permit (<code>permit.mee.gov.cn</code>)</th>
+            <td>Active permit registered to factory address</td>
+            <td>None (office suites cannot obtain factory permits)</td>
+          </tr>
+          <tr>
+            <th scope="row">Product Catalog Depth</th>
+            <td>Narrow, deep focus on 1–2 manufacturing processes</td>
+            <td>Broad catalog (yoga mats + chargers + screws)</td>
+          </tr>
+          <tr>
+            <th scope="row">Registered Address</th>
+            <td>Industrial park / plant building (厂房 / 工业区)</td>
+            <td>Commercial office suite (写字楼 / 室)</td>
+          </tr>
+          <tr>
+            <th scope="row">Technical Spec Answers</th>
+            <td>Instant answers on tolerances, molds, and reject rates</td>
+            <td>Stalls with "I will check with our engineer/factory"</td>
+          </tr>
+          <tr>
+            <th scope="row">Bank Account Name</th>
+            <td>Matches exact Mainland Chinese corporate license</td>
+            <td>Often routes to HK shell company or unrelated entity</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2 id="checklist">How to Check a Chinese Supplier Business License in 3 Steps</h2>
+      <p>
+        <strong>Step 1: Request the 18-digit Unified Social Credit Code (统一社会信用代码).</strong> Ask the supplier on Alibaba chat before paying for samples. Real factories provide this immediately; evasive sellers are a red flag.
+      </p>
+      <p>
+        <strong>Step 2: Run the code on NECIPS (<code>gsxt.gov.cn</code>) or Aiqicha.</strong> Check three fields: Paid-in Capital (实缴资本) vs. Subscribed Capital, Insured Worker Headcount (参保人数—many "500-worker" Alibaba storefronts show 0–3 insured staff), and Business Scope.
+      </p>
+      <p>
+        <strong>Step 3: Verify the Unfakeable Pollution Permit &amp; 1688 Baseline.</strong> Search the company name on <code>permit.mee.gov.cn</code> if your product involves molding, coating, textiles, or metalwork. Then reverse-image search their product on <code>1688.com</code> to see true domestic RMB factory pricing.
+      </p>
+
+      <h2>How to Avoid Golden Sample Bait-and-Switch and Payment Scams</h2>
+      <p>
+        Even after verifying a factory, protect your 30% deposit with three non-negotiable rules:
+      </p>
+      <ul>
+        <li><strong>Never leave Alibaba Trade Assurance for payments:</strong> If a supplier moves chat to WhatsApp and claims PayPal/Alibaba has "technical errors" to request a direct bank wire or crypto, walk away immediately.</li>
+        <li><strong>Lock a Pre-Production Sample (PPS) &amp; AQL Clause:</strong> Specify exact materials, weight, and defect tolerances in a bilingual Purchase Order. Never accept vague promises.</li>
+        <li><strong>Tie the 70% balance to Pre-Shipment Inspection (PSI):</strong> Hire an independent third-party inspector (such as QIMA or SGS) on the factory floor before releasing the final 70%.</li>
+      </ul>
+
+      <h2 id="vs-alternatives">Forensic Desk Audit vs. QIMA/SGS vs. Sourcing Agents</h2>
+      <p>
+        <strong>2-sentence verdict:</strong> Pick on-site agencies like QIMA or SGS when you need physical AQL carton inspection, drop testing, or lab compliance before shipping; pick a 24h Forensic Desk Audit ($25–$95) before paying for samples or wiring a 30% deposit so you never fund an undisclosed middleman.
+      </p>
+
+      <table>
+        <caption>2026 China Supplier Verification Options Compared</caption>
+        <thead>
+          <tr>
+            <th scope="col">Option</th>
+            <th scope="col">Typical Cost</th>
+            <th scope="col">Best Used When</th>
+            <th scope="col">Honest Trade-Off</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">24h Forensic Desk Audit (Fiverr)</th>
+            <td><strong>$25 – $95</strong> (1–3 suppliers)</td>
+            <td>Pre-deposit vetting: NECIPS license, insured workers, MEE permit &amp; 1688 RMB price gap</td>
+            <td>Remote registry &amp; price check only; does not physically count cartons</td>
+          </tr>
+          <tr>
+            <th scope="row">DIY Self-Audit Kit (Gumroad)</th>
+            <td><strong>$29</strong> (one-time)</td>
+            <td>Sourcing 5+ products and want to run Chinese registry checks yourself</td>
+            <td>Requires 15–20 mins per check using Chrome Translate on Chinese portals</td>
+          </tr>
+          <tr>
+            <th scope="row">QIMA / SGS On-Site Inspection</th>
+            <td><strong>$299+ / man-day</strong></td>
+            <td>Pre-shipment AQL defect checks, lab safety tests, and container loading</td>
+            <td>Expensive to run on 3–5 unvetted Alibaba leads before narrowing down</td>
+          </tr>
+          <tr>
+            <th scope="row">Traditional Sourcing Agent</th>
+            <td>"Free" or 5%–10% (often 15%–30% hidden markup)</td>
+            <td>Full-service import handling when you lack time to manage logistics</td>
+            <td>Conflict of interest if the agent takes secret factory kickbacks</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p><strong>Where QIMA / SGS is the better choice:</strong></p>
+      <ul>
+        <li>Physical pre-shipment AQL sampling on 1,000+ units before releasing the 70% balance.</li>
+        <li>Certified lab testing (CE, FCC, RoHS, FDA food-contact compliance).</li>
+        <li>On-site factory social compliance or ISO quality management audits.</li>
+      </ul>
+
+      <div class="cta-box" id="audit-kit">
+        <h3>Verify Your Alibaba / 1688 Supplier in 24 Hours (Zero Factory Kickbacks)</h3>
+        <p>
+          Send 1–3 Alibaba or 1688 links and get an English Forensic Audit Report covering NECIPS manufacturing scope, insured worker count, MEE pollution permits, and true 1688 RMB factory baseline pricing.
+        </p>
+        <div class="cta-actions">
+          <a class="btn-primary" href="https://www.fiverr.com/yx_4869" target="_blank" rel="noopener">Order 24h Audit ($25–$195 on Fiverr)</a>
+          <a class="btn-secondary" href="https://yinxu.gumroad.com/l/china-factory-audit-kit" target="_blank" rel="noopener">Get DIY Self-Audit Kit ($29)</a>
+          <a class="btn-secondary" href="mailto:yinxu4869@gmail.com?subject=24h%20Forensic%20Factory%20Audit">Direct Email Inquiry</a>
+        </div>
+      </div>
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <strong>Does Alibaba Trade Assurance protect against quality defects?</strong>
+        Only partially. Trade Assurance is effective for non-delivery, but subtle quality defects and bait-and-switch materials are notoriously hard to win in disputes unless your PO lists exact measurable tolerances.
+      </div>
+      <div class="faq-item">
+        <strong>What if the supplier asks me to wire money to a Hong Kong bank account?</strong>
+        If a Mainland Chinese manufacturer asks you to pay an unrelated Hong Kong trading company or personal account, stop immediately. The beneficiary name should match the verified corporate entity on your contract.
+      </div>
+      <div class="faq-item">
+        <strong>Is a trading company always a scam?</strong>
+        No. Good trading companies can consolidate small MOQs across multiple factories. The risk is when they pretend to be the factory, add hidden markups, and lack control over production quality.
+      </div>
+    </article>
+
+    <footer>
+      <p>China Factory Forensic Audit &middot; Contact: yinxu4869@gmail.com &middot; WhatsApp: +86 13220352652</p>
+    </footer>
+  </main>
+</body>
+</html>
